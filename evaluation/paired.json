@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "split": "confirmation",
+    "text": "Лиса.",
+    "seed": 1714,
+    "base": {
+      "whisper": "Лиса",
+      "gigaam": "лиса",
+      "original_float_wav_sha256": "9cff0c1c7a657a79539665cf2c613cd87b79819092b25082eceb170f062adccb",
+      "loss": 0.9370834827423096
+    },
+    "lora": {
+      "whisper": "Лиса",
+      "gigaam": "лиса",
+      "original_float_wav_sha256": "161852c4d9d33b220fe1ab71752ea441890aa865130f9f6914c7a484da6cb3c9",
+      "loss": 0.5577989816665649
+    }
+  },
+  {
+    "id": 2,
+    "split": "confirmation",
+    "text": "Черепаха.",
+    "seed": 1714,
+    "base": {
+      "whisper": "Черепаха",
+      "gigaam": "черепаха",
+      "original_float_wav_sha256": "d98ffe94c25e5ea66c71a31fbba3882cf0957296927089fd9a681d5dfaf62365",
+      "loss": 0.8536655306816101
+    },
+    "lora": {
+      "whisper": "Черепаха",
+      "gigaam": "черепаха",
+      "original_float_wav_sha256": "b403a4e1e41619239f3a474d7ef9f990bbf2b35911aebd4794440773885de543",
+      "loss": 1.133476734161377
+    }
+  },
+  {
+    "id": 3,
+    "split": "confirmation",
+    "text": "Ракета.",
+    "seed": 1714,
+    "base": {
+      "whisper": "Ракета",
+      "gigaam": "ракета",
+      "original_float_wav_sha256": "85eebd85103b1d742b34157da04f67a9fe5bdfffd024da9f4841240ad72166f6",
+      "loss": 1.0994006395339966
+    },
+    "lora": {
+      "whisper": "Ракета",
+      "gigaam": "ракета",
+      "original_float_wav_sha256": "0aae9cc606ba6def8bd1b3786b22a0d779cdc0f2536742b832e9aa3f06bf38d4",
+      "loss": 1.012944221496582
+    }
+  },
+  {
+    "id": 4,
+    "split": "confirmation",
+    "text": "Клубника.",
+    "seed": 1714,
+    "base": {
+      "whisper": "клубника",
+      "gigaam": "клубника",
+      "original_float_wav_sha256": "629aff6094c30542f0bfdfedc7717ffd475607ca5f22e1c601d891c9c3983ac6",
+      "loss": 1.1020978689193726
+    },
+    "lora": {
+      "whisper": "Клубника",
+      "gigaam": "клубника",
+      "original_float_wav_sha256": "f3f9c329d3e637c5c500f0cc1b0c7a1dd1f5ff9bd542df86d47beeb36ffc997e",
+      "loss": 0.8193010687828064
+    }
+  },
+  {
+    "id": 5,
+    "split": "confirmation",
+    "text": "Два.",
+    "seed": 1718,
+    "base": {
+      "whisper": "2",
+      "gigaam": "два",
+      "original_float_wav_sha256": "f64255ffe0bc502361a47b5300cee2ef72eca16cae9966ecb04500ad96dd036b",
+      "loss": 0.9288497567176819
+    },
+    "lora": {
+      "whisper": "2",
+      "gigaam": "два",
+      "original_float_wav_sha256": "a96a6df3f2fe630363b5df6b8580703a7285090a95f0fa66a1c3238e7e2dde2d",
+      "loss": 0.8818336725234985
+    }
+  },
+  {
+    "id": 6,
+    "split": "confirmation",
+    "text": "Семь.",
+    "seed": 1718,
+    "base": {
+      "whisper": "7",
+      "gigaam": "семь",
+      "original_float_wav_sha256": "2aedd28ce2b58fe7c86d1e6e9625db12cdc7d2f57a7376d3bc59129aca529546",
+      "loss": 0.7341492772102356
+    },
+    "lora": {
+      "whisper": "Семь",
+      "gigaam": "семь",
+      "original_float_wav_sha256": "277c59cb2e8539b08a5f02ffc9e9ffc2b268de3430e909c0e3974b37c89ef865",
+      "loss": 0.569471001625061
+    }
+  },
+  {
+    "id": 7,
+    "split": "confirmation",
+    "text": "Убери два яблока.",
+    "seed": 1718,
+    "base": {
+      "whisper": "Убери два яблока.",
+      "gigaam": "убери два яблока",
+      "original_float_wav_sha256": "21496c91231623e91534f62bac64379d62dc6d598d531f1fbdb908760c708bee",
+      "loss": 1.1348956823349
+    },
+    "lora": {
+      "whisper": "Убери два яблока.",
+      "gigaam": "убери два яблока",
+      "original_float_wav_sha256": "9eceb988f214fb95a6ebe3c69de888504bb794939293f1d80b4ef235df694b90",
+      "loss": 0.789139986038208
+    }
+  },
+  {
+    "id": 8,
+    "split": "confirmation",
+    "text": "Добавь ещё три яблока.",
+    "seed": 1718,
+    "base": {
+      "whisper": "Добавь еще три яблока.",
+      "gigaam": "добавь ещ три яблока",
+      "original_float_wav_sha256": "cee70398fec29ae92d1eff19af0cff9f56c0ab2f0f78fb01905e0daa1b0a798b",
+      "loss": 0.7033335566520691
+    },
+    "lora": {
+      "whisper": "Добавь еще три яблока.",
+      "gigaam": "добавь ещ три яблока",
+      "original_float_wav_sha256": "140beaf4363bf70cfd45728f9aa803a143ac3e11a15d9bb2f744fb90a912cbb9",
+      "loss": 0.5757033824920654
+    }
+  },
+  {
+    "id": 9,
+    "split": "confirmation",
+    "text": "Кит! Какой буквы не хватает?",
+    "seed": 1722,
+    "base": {
+      "whisper": "Кит, какой буквы не хватает?",
+      "gigaam": "кит какой буквы не хватает",
+      "original_float_wav_sha256": "3bd92ef7121b5cfdf75e877ee9b8ba006e260c48aa61a0b7ba660b202f432aa7",
+      "loss": 0.7901538610458374
+    },
+    "lora": {
+      "whisper": "Кит, какой буквы не хватает?",
+      "gigaam": "кит какой буквы не хватает",
+      "original_float_wav_sha256": "b468b250ca341ea6233187726caf0b4f7d28eba4d65338fabbef530aeb220d4d",
+      "loss": 0.6787738800048828
+    }
+  },
+  {
+    "id": 10,
+    "split": "confirmation",
+    "text": "Привет! С кем поиграем?",
+    "seed": 1722,
+    "base": {
+      "whisper": "Привет! С кем поиграем?",
+      "gigaam": "привет с кем поиграем",
+      "original_float_wav_sha256": "b74e44ed77dde2f2c66f1f0d01e2a1be6e9e4762f9625503a5a63621a25bde7b",
+      "loss": 0.771523654460907
+    },
+    "lora": {
+      "whisper": "Привет! С кем поиграем?",
+      "gigaam": "привет с кем поиграем",
+      "original_float_wav_sha256": "20e1394722fe0909da22c96a22e6b426e6f05a4fd6f322f2b2a4fbc10256d00b",
+      "loss": 0.7889701128005981
+    }
+  },
+  {
+    "id": 11,
+    "split": "confirmation",
+    "text": "Собери слово из слогов!",
+    "seed": 1722,
+    "base": {
+      "whisper": "Собери слово из слогов.",
+      "gigaam": "собери слово из слогов",
+      "original_float_wav_sha256": "5b3f18d57fef7602bdfa7d4cf6c7fdfe81a8fdca35a09f0cf8b5d3ccc3df4e4d",
+      "loss": 0.7278067469596863
+    },
+    "lora": {
+      "whisper": "Собери слово из слогов.",
+      "gigaam": "собери слово из слогов",
+      "original_float_wav_sha256": "ab97ca6e3f7a9a493fb33e0930cb2a501cfd438835f943b9635fad2a17f4ac76",
+      "loss": 0.8915687203407288
+    }
+  },
+  {
+    "id": 12,
+    "split": "confirmation",
+    "text": "Коснись каждого яблока.",
+    "seed": 1722,
+    "base": {
+      "whisper": "Коснись каждого яблока.",
+      "gigaam": "коснись каждого яблока",
+      "original_float_wav_sha256": "1ac2f83524da774e37b5887d5f1993bd0ca7a4580dcb7cb7e7ed968bb6f9ca3c",
+      "loss": 0.49485036730766296
+    },
+    "lora": {
+      "whisper": "Коснись каждого яблока.",
+      "gigaam": "коснись каждого яблока",
+      "original_float_wav_sha256": "a0a43c27f8c70475fd87681764f5ca2c2aee396bc6cd7665e8f5870fb9601479",
+      "loss": 0.3547041118144989
+    }
+  },
+  {
+    "id": 13,
+    "split": "new",
+    "text": "Прыг! И лиса уже в вагоне!",
+    "seed": 1726,
+    "base": {
+      "whisper": "Прык и леса уже в вагоне.",
+      "gigaam": "прыг и лиса уже в вагоне",
+      "original_float_wav_sha256": "aef2766d785420631eb88a548fb5dbcbd10a618e2031be57b7b3a4830d6b07b3"
+    },
+    "lora": {
+      "whisper": "Прык и лиса уже в вагоне.",
+      "gigaam": "прыг и лиса уже в вагоне",
+      "original_float_wav_sha256": "46cbd07884dc1350e1965ade48b242dc96c2e6e5a9e99de0c322a1b8e5257e3f"
+    }
+  },
+  {
+    "id": 14,
+    "split": "new",
+    "text": "В большой корзинке три яблока.",
+    "seed": 1726,
+    "base": {
+      "whisper": "В большой корзинке три яблока.",
+      "gigaam": "в большой корзинке три яблока",
+      "original_float_wav_sha256": "4936d854bd952932bb8f9b05fc2351b9f4926c657d123a7484bd2be0747856d3"
+    },
+    "lora": {
+      "whisper": "В большой корзинке три яблока.",
+      "gigaam": "в большой корзинке три яблока",
+      "original_float_wav_sha256": "11c0327c033f0521b03d58fe09b1f333d868a075e762622ce1d25880f72e43ef"
+    }
+  },
+  {
+    "id": 15,
+    "split": "new",
+    "text": "Давай найдём букву И.",
+    "seed": 1726,
+    "base": {
+      "whisper": "Давай найдем букву i.",
+      "gigaam": "давай найдем букву и",
+      "original_float_wav_sha256": "06b36636663e901271ff04a4d1d85cb74572354b44f7ceb3f5cd090644bf1c6e"
+    },
+    "lora": {
+      "whisper": "Давай найдем букву И.",
+      "gigaam": "давай найдем букву и",
+      "original_float_wav_sha256": "73f46d6fc6986271293d22f81efb838dd23eeaf3ddb31383a594820bc72d0071"
+    }
+  },
+  {
+    "id": 16,
+    "split": "new",
+    "text": "Ой, а кто это мяукает?",
+    "seed": 1726,
+    "base": {
+      "whisper": "Ой, а кто это мяукает?",
+      "gigaam": "ой а кто это мяукает",
+      "original_float_wav_sha256": "c7223db41de899834e5ab2246e8d4fc59b6e82448d6126076b46a72aa555abc3"
+    },
+    "lora": {
+      "whisper": "Ой, а кто это мяукает?",
+      "gigaam": "ой а кто это мяукает",
+      "original_float_wav_sha256": "e626431a4fe036f5a2b6f373a440ef737a09dde473c9a2a04e1fe7dd57eefa74"
+    }
+  }
+]

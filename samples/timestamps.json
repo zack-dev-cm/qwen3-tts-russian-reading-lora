@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Лиса.",
+    "base_seconds": 0.0,
+    "adapter_seconds": 1.46
+  },
+  {
+    "text": "Черепаха.",
+    "base_seconds": 3.37,
+    "adapter_seconds": 5.07
+  },
+  {
+    "text": "Ракета.",
+    "base_seconds": 7.14,
+    "adapter_seconds": 8.68
+  },
+  {
+    "text": "Клубника.",
+    "base_seconds": 10.59,
+    "adapter_seconds": 12.21
+  },
+  {
+    "text": "Два.",
+    "base_seconds": 14.28,
+    "adapter_seconds": 15.58
+  },
+  {
+    "text": "Семь.",
+    "base_seconds": 17.49,
+    "adapter_seconds": 18.71
+  },
+  {
+    "text": "Убери два яблока.",
+    "base_seconds": 20.46,
+    "adapter_seconds": 22.88
+  },
+  {
+    "text": "Добавь ещё три яблока.",
+    "base_seconds": 25.51,
+    "adapter_seconds": 27.85
+  },
+  {
+    "text": "Кит! Какой буквы не хватает?",
+    "base_seconds": 30.88,
+    "adapter_seconds": 34.02
+  },
+  {
+    "text": "Привет! С кем поиграем?",
+    "base_seconds": 37.45,
+    "adapter_seconds": 40.27
+  },
+  {
+    "text": "Собери слово из слогов!",
+    "base_seconds": 43.46,
+    "adapter_seconds": 45.88
+  },
+  {
+    "text": "Коснись каждого яблока.",
+    "base_seconds": 48.83,
+    "adapter_seconds": 51.25
+  },
+  {
+    "text": "Прыг! И лиса уже в вагоне!",
+    "base_seconds": 54.28,
+    "adapter_seconds": 57.42
+  },
+  {
+    "text": "В большой корзинке три яблока.",
+    "base_seconds": 60.93,
+    "adapter_seconds": 63.83
+  },
+  {
+    "text": "Давай найдём букву И.",
+    "base_seconds": 67.26,
+    "adapter_seconds": 69.6
+  },
+  {
+    "text": "Ой, а кто это мяукает?",
+    "base_seconds": 72.31,
+    "adapter_seconds": 75.29
+  }
+]

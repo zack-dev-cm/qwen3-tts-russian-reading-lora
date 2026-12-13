@@ -1,0 +1,13 @@
+{
+  "non_streaming_mode": true,
+  "do_sample": true,
+  "top_p": 0.93,
+  "top_k": 40,
+  "temperature": 0.66,
+  "subtalker_dosample": true,
+  "subtalker_top_k": 40,
+  "subtalker_top_p": 0.94,
+  "subtalker_temperature": 0.68,
+  "max_new_tokens": 70,
+  "repetition_penalty": 1.05
+}
