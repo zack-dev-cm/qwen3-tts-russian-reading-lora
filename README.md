@@ -68,6 +68,8 @@ Training ran on one Tesla T4 for 130 updates. Epoch two, at update 52, gave the 
 
 Loss is mean per-utterance cross entropy for the first acoustic token stream, including the stop token. Lower is better. Nine confirmation prompts improved. The word «черепаха», the greeting and the syllable instruction scored worse. The release preserves all of these examples.
 
+Listen for stress, vowel sounds and intonation before using a recording. In a game prompt, the model pronounced «Все собрались» as «Всё собрались». The scoring script treats е and ё as the same letter, so a perfect transcript score can miss this error. Check the actual audio and rephrase the prompt if the pronunciation stays wrong.
+
 These small tests measure new text for one synthetic speaker. They cannot establish a listener’s preference, perceived age, or suitability for teaching. Isolated letters and syllables are especially uncertain. In a separate set of game recordings the recognizer transcribed an isolated «тэ» as «ты». Have a Russian speaker listen before using the clips to teach pronunciation. The model was not evaluated on long narration or other languages.
 
 ## Provenance
